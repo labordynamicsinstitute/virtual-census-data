@@ -1,4 +1,7 @@
-Provided by the Census Bureau.
+$Id$
+$URL$
+
+Information provided by the Census Bureau.
 
 File structure for person files:
 
