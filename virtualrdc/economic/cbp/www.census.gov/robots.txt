@@ -1,8 +1,0 @@
-User-agent: *
-Disallow: /fpdsp/
-Disallow: /system/
-Disallow: /dcmd/
-Disallow: /population/www/coop/server/ 
-Disallow: /cgi-bin/
-Disallow: /test/
-Disallow: /hrd/www/title13/
